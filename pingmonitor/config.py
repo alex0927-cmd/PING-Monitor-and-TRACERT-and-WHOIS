@@ -5,8 +5,14 @@ import sys
 from pathlib import Path
 
 APP_NAME = "Ping Monitor"
-APP_VERSION = "1.0.0"
-MANUAL_URL = "https://www.softperfect.com/products/toolkit/pingmonitor/manual"
+APP_VERSION = "1.0.1"
+
+ABOUT_TEXT_UK = (
+    "Моніторинг хостів через ICMP ping.\n"
+    "Трасування маршруту, графіки, сповіщення.\n\n"
+    "Без телеметрії — усі дані лише на вашому ПК.\n"
+    "Статистика зберігається локально в SQLite."
+)
 
 # Максимум історії ping-статистики для хостів, що ще є в списку.
 MAX_HISTORY_DAYS = 365

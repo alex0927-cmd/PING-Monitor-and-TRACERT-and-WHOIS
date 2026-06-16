@@ -11,7 +11,7 @@ python smoke_test.py
 if errorlevel 1 exit /b 1
 
 echo Packing PingMonitor (Flet / Flutter)...
-flet pack main.py -y --name PingMonitor --product-name "Ping Monitor" --product-version 1.0.0 --hidden-import pingmonitor.gui.flet_app --hidden-import pingmonitor.gui.flet_theme --hidden-import pingmonitor.gui.flet_compat --hidden-import pingmonitor.gui.flet_toast --hidden-import pingmonitor.address_info --hidden-import pingmonitor.privacy --hidden-import flet_charts
+flet pack main.py -y --name PingMonitor --product-name "Ping Monitor" --product-version 1.0.1 --hidden-import pingmonitor.gui.flet_app --hidden-import pingmonitor.gui.flet_theme --hidden-import pingmonitor.gui.flet_compat --hidden-import pingmonitor.gui.flet_toast --hidden-import pingmonitor.address_info --hidden-import pingmonitor.privacy --hidden-import flet_charts
 if errorlevel 1 (
     echo flet pack failed, trying PyInstaller fallback...
     python -m pip install pyinstaller -q

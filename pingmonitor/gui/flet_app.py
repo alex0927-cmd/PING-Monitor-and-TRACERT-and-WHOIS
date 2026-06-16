@@ -14,7 +14,7 @@ import flet_charts as fch
 
 from pingmonitor.address_info import gather_address_details
 from pingmonitor.alerts import AlertService
-from pingmonitor.config import APP_NAME, APP_VERSION, CHART_DISPLAY_DAYS, MANUAL_URL, MAX_HISTORY_DAYS, ensure_app_dir
+from pingmonitor.config import APP_NAME, APP_VERSION, CHART_DISPLAY_DAYS, ABOUT_TEXT_UK, MAX_HISTORY_DAYS, ensure_app_dir
 from pingmonitor.database import Database
 from pingmonitor.privacy import PRIVACY_STATEMENT_UK
 from pingmonitor.gui.flet_compat import border_all, close_dialog, open_dialog, pad
@@ -947,11 +947,10 @@ class PingMonitorFlet:
             content=ft.Column(
                 [
                     ft.Text(f"Версія {APP_VERSION} — Flet / Material 3"),
-                    ft.Text("Моніторинг хостів через ICMP ping."),
-                    ft.Text("Без телеметрії. Дані лише на вашому ПК.", color=ft.Colors.PRIMARY, size=12),
-                    ft.Text(MANUAL_URL, color=ft.Colors.PRIMARY, size=12),
+                    ft.Text(ABOUT_TEXT_UK, size=13),
                 ],
                 tight=True,
+                spacing=8,
             ),
             actions=[text_button("Закрити", on_click=lambda _e: close_dialog(self.page, dlg))],
         )

@@ -4,7 +4,7 @@ import tkinter as tk
 from tkinter import messagebox, ttk
 from typing import Callable, Optional
 
-from pingmonitor.config import APP_NAME, APP_VERSION, MANUAL_URL, MAX_HISTORY_DAYS
+from pingmonitor.config import APP_NAME, APP_VERSION, ABOUT_TEXT_UK, MAX_HISTORY_DAYS
 from pingmonitor.database import Database
 from pingmonitor.models import Host
 
@@ -179,9 +179,8 @@ class AboutDialog(tk.Toplevel):
         frm = ttk.Frame(self, padding=16)
         frm.pack()
         ttk.Label(frm, text=APP_NAME, font=("Segoe UI", 14, "bold")).pack(anchor="w")
-        ttk.Label(frm, text=f"Версія {APP_VERSION} (Python port)").pack(anchor="w", pady=(4, 8))
-        ttk.Label(frm, text="Моніторинг доступності хостів через ICMP ping.").pack(anchor="w")
-        ttk.Label(frm, text=MANUAL_URL, foreground="#0066cc").pack(anchor="w", pady=(8, 0))
+        ttk.Label(frm, text=f"Версія {APP_VERSION} — Flet / Material 3").pack(anchor="w", pady=(4, 8))
+        ttk.Label(frm, text=ABOUT_TEXT_UK, wraplength=360, justify="left").pack(anchor="w")
         ttk.Button(frm, text="Закрити", command=self.destroy).pack(anchor="e", pady=(12, 0))
 
 
