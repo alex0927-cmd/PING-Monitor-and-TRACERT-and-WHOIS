@@ -2,7 +2,8 @@
 
 <img width="1083" height="750" alt="image" src="https://github.com/user-attachments/assets/adff07d4-b4aa-4abe-8d95-60392118a86d" />
 
-<img width="811" height="564" alt="image" src="https://github.com/user-attachments/assets/260505c7-0a6d-4048-b77a-01a289db6932" />
+<img width="1001" height="698" alt="Знімок екрана 2026-06-16 230414" src="https://github.com/user-attachments/assets/e2191a98-b0cb-4fbb-b03f-400b4441f204" />
+
 
 
 
