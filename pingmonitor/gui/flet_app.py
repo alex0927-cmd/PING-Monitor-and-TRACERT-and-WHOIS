@@ -882,7 +882,7 @@ class PingMonitorFlet:
         ]
         body: list[ft.Control] = []
         theme_seg = ft.SegmentedButton(
-            selected={self.db.get_setting("THEME_MODE", "dark")},
+            selected=[self.db.get_setting("THEME_MODE", "dark")],
             segments=[
                 ft.Segment(value="dark", label=ft.Text("Темна"), icon=ft.Icon(ft.Icons.DARK_MODE)),
                 ft.Segment(value="light", label=ft.Text("Світла"), icon=ft.Icon(ft.Icons.LIGHT_MODE)),
@@ -915,7 +915,7 @@ class PingMonitorFlet:
         def apply(_e) -> None:
             for key, ctrl in fields.items():
                 if key == "THEME_MODE" and isinstance(ctrl, ft.SegmentedButton):
-                    selected = next(iter(ctrl.selected), "dark")
+                    selected = ctrl.selected[0] if ctrl.selected else "dark"
                     self.db.set_setting(key, selected)
                     self._apply_theme(theme_mode_from_setting(selected))
                 elif isinstance(ctrl, ft.Switch):
